@@ -31,6 +31,7 @@ defmodule BedrockAgentcore.MixProject do
       {:req, "~> 0.5"},
       {:ex_aws, "~> 2.5"},
       {:hackney, "~> 1.20"},
+      {:ex_doc, ">= 0.0.0", only: :dev, runtime: false},
       {:stream_data, "~> 1.1", only: :test}
     ]
   end
