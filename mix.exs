@@ -9,7 +9,7 @@ defmodule BedrockAgentcore.MixProject do
       name: "bedrock-agentcore-sdk-elixir",
       description:
         "Elixir SDK for AWS Bedrock AgentCore runtime, memory, tools, and identity APIs",
-      source_url: "https://github.com/aws/bedrock-agentcore-sdk-elixir",
+      source_url: "https://github.com/jbosse/bedrock-agentcore-sdk-elixir",
       package: package(),
       start_permanent: Mix.env() == :prod,
       deps: deps()
@@ -39,7 +39,7 @@ defmodule BedrockAgentcore.MixProject do
     [
       licenses: ["Apache-2.0"],
       links: %{
-        "GitHub" => "https://github.com/aws/bedrock-agentcore-sdk-elixir",
+        "GitHub" => "https://github.com/jbosse/bedrock-agentcore-sdk-elixir",
         "AgentCore Docs" =>
           "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html"
       }
